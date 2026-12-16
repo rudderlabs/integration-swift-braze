@@ -79,7 +79,7 @@
   "fileHashes": {
     ".github/CODEOWNERS": "b6186d483919a45be6dd29537a58adc1a5a34338ab74fcf6e9985506c18eb025",
     ".gitignore": "6c3f21e0d020c2a3887f176d7d69e0e6456e31888e053bf9dd5d1c5c78972aeb",
-    "CHANGELOG.md": "483f90e358a7b7f5a65efbf3d8607202e695e5c93d03ce426e2df1e4abe97013",
+    "CHANGELOG.md": "3ef4007ee503e1925ff33600496074df03b2d36bc3d76273043bdc2594c30fad",
     "CONTRIBUTING.md": "16cc37a206bc8ff87fd01913e4f94e45c254beb5b3b3602e791a8ee0014f87ae",
     "LICENSE": "130c075edb106634e90df2eb62cba8f7a3cb2c0e8ccec39cb168fc649684205d",
     "Package.swift": "027264f533f2eb408c4744429eaefef29fe9fddb1788fd2b01bc902704bfb4ba",
@@ -87,11 +87,11 @@
     "Sources/RudderIntegrationBraze/BrazeAdapter.swift": "0b090324f119ec7bd6f070b9b3947790427a1f3c28f78520a94e9bd04142fb7d",
     "Sources/RudderIntegrationBraze/BrazeIntegration.swift": "26157a9b6aeb37f6ef6795cbba457b1d9602ca9a176ed097a336de3a20e2a417",
     "Sources/RudderIntegrationBraze/EcommerceUtil.swift": "49d2edb1a6ec8deaa0f7cb43b31572ede15262f04d265adf7f1b8f2343a9a4bb",
-    "Sources/RudderIntegrationBraze/ObjCBrazeIntegration.swift": "46491ad47fb452aff381df9838eaec4a57e266cfdd785f52f7322a3ef6230401",
+    "Sources/RudderIntegrationBraze/ObjCBrazeIntegration.swift": "65de1e4b427fe7c70e853c17e7c86552a834151cfc50c68085b829bde0e358d3",
     "Sources/RudderIntegrationBraze/RudderBrazeConfig.swift": "119a03ec58d93c31c5a0e0f794cee242600c5ca6a7c7d88f51d9084bbc041366",
     "Sources/RudderIntegrationBraze/Utils.swift": "7f51c2851c8804336cee12e4d73be1f6f17dee6166d092fff8ad06dbe65ab972",
-    "Sources/RudderIntegrationBraze/Version.swift": "aea5a0ed17b36107374d896dd02fabcf42bf400a115ff5be1488f806ef5f35b7",
-    "VERSION": "e1d49c569ae09b2ede16e2d83820a3809b35eb6c44c13ba9b5330598d6b8f43c"
+    "Sources/RudderIntegrationBraze/Version.swift": "1dd21c707c0ec9599b7c3f5d8065b66c02bc30b1dfa6e16bbfd9af8423f09ef6",
+    "VERSION": "cd6321af37482f49efc326524a9fcd7fc86902a48da8d4bbd3dc718d290c3fea"
   },
   "package": "braze",
   "policies": {
@@ -101,11 +101,11 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "0f4035ab675086fd875e755b05e209b3eeb0e74c",
+  "sourceCommit": "5d12b36d0fbf83ab04bb8b49fe2bc98b29f163c1",
   "sourceRepository": "rudderlabs/rudder-monorepo-swift",
   "targetClosure": [
     "RudderStackAnalytics",
     "RudderIntegrationBraze"
   ],
-  "version": "4.0.0"
+  "version": "4.0.1"
 }
